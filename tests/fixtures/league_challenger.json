@@ -1,0 +1,41 @@
+{
+  "tier": "CHALLENGER",
+  "leagueId": "00000000-0000-0000-0000-000000000001",
+  "queue": "RANKED_TFT",
+  "name": "Test League",
+  "entries": [
+    {
+      "puuid": "puuid-a",
+      "leaguePoints": 1200,
+      "rank": "I",
+      "wins": 40,
+      "losses": 60,
+      "veteran": true,
+      "inactive": false,
+      "freshBlood": false,
+      "hotStreak": false
+    },
+    {
+      "puuid": "puuid-b",
+      "leaguePoints": 1500,
+      "rank": "I",
+      "wins": 30,
+      "losses": 20,
+      "veteran": false,
+      "inactive": false,
+      "freshBlood": true,
+      "hotStreak": true
+    },
+    {
+      "puuid": "puuid-c",
+      "leaguePoints": 900,
+      "rank": "I",
+      "wins": 0,
+      "losses": 0,
+      "veteran": false,
+      "inactive": true,
+      "freshBlood": false,
+      "hotStreak": false
+    }
+  ]
+}
