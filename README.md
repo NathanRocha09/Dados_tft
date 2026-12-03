@@ -1,6 +1,6 @@
 # pipeline-tft-neith
 
-Projeto de estudo de engenharia de dados: um pipeline **ETL** que busca as ligas ranqueadas de **Teamfight Tactics** na [Riot API](https://developer.riotgames.com) e grava em um banco **SQLite** local. Tudo é gratuito e roda só no seu computador.
+Projeto de estudo de engenharia de dados: um pipeline **ETL** que busca as ligas ranqueadas de **Teamfight Tactics** na [Riot API](https://developer.riotgames.com) e grava em um banco **SQLite** local. 
 
 ```
 Riot API ──extract──▶ data/raw/*.json ──transform──▶ tabela (pandas) ──load──▶ data/tft.db
